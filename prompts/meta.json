@@ -1,0 +1,17 @@
+{
+  "mode": "live-generate",
+  "generation_id": "gen-2026-05-20-maison-livre",
+  "company": "MAISON LIVRE",
+  "industry": "fashion / womenswear ready-to-wear",
+  "archetype": "G-premium",
+  "style": "S6",
+  "voice_family": "V2",
+  "scene_variant": "S6.V4 — Runway Gaze Slow-Pan (atelier)",
+  "motion_variant": "G.M1 — Static Ambient (cinematic loop)",
+  "narrative_shape": "editorial-slow-reveal",
+  "composition_pattern": "right-third",
+  "lighting_temperature": "studio-controlled",
+  "industry_video_tone": "fallback-warm-slow",
+  "brand_palette_name": "deep maroon / archive cream / studio ink / soft rose / burnt sienna",
+  "brand_grade": "studio-controlled warm tungsten with deep maroon shadows, cream highlights, no green tint, no cool blue, low saturation, editorial restraint"
+}

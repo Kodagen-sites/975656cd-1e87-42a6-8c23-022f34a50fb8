@@ -1,0 +1,16 @@
+{
+  "images": {
+    "section-cta": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/section-cta.jpg",
+    "service-atelier-commissions": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/service-atelier-commissions.jpg",
+    "service-studio-appointments": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/service-studio-appointments.jpg",
+    "section-mockup": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/section-mockup.jpg",
+    "service-ready-to-wear": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/service-ready-to-wear.jpg",
+    "service-archive-translation": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/images/service-archive-translation.jpg"
+  },
+  "videos": {
+    "scene-1": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/975656cd-1e87-42a6-8c23-022f34a50fb8/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "bucket": "site-assets",
+  "projectId": "975656cd-1e87-42a6-8c23-022f34a50fb8"
+}
